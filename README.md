@@ -1,6 +1,9 @@
 # Selenium Amazon Captcha Solver (Python) with CapMonster Cloud
 
-A runnable **Python Selenium** example that solves the **Amazon captcha** ("Type the characters you see in this image") in a real Chrome session using the ImageToText task of the official CapMonster Cloud Python SDK.
+[![tests](https://github.com/CapMonsterCloud/python-selenium-amazon-captcha-solver/actions/workflows/test.yml/badge.svg)](https://github.com/CapMonsterCloud/python-selenium-amazon-captcha-solver/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+A runnable **Python Selenium** example that solves the **Amazon captcha** ("Type the characters you see in this image") in a real Chrome session using the ImageToText task of the official [CapMonster Cloud](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-selenium-amazon-captcha&utm_content=intro) Python SDK.
 
 ## What this example does
 
@@ -13,13 +16,13 @@ A runnable **Python Selenium** example that solves the **Amazon captcha** ("Type
 
 - Python 3.9+
 - Google Chrome (Selenium Manager fetches a matching chromedriver)
-- A CapMonster Cloud API key
+- A CapMonster Cloud API key (see [Get an API key](#get-an-api-key))
 
 ## Quick start
 
 ```bash
-git clone https://github.com/CapMonsterCloud/python-selenium-amazon-captcha-capmonster.git
-cd python-selenium-amazon-captcha-capmonster
+git clone https://github.com/CapMonsterCloud/python-selenium-amazon-captcha-solver.git
+cd python-selenium-amazon-captcha-solver
 pip install -r requirements.txt
 
 export CAPMONSTER_API_KEY=your_key        # Windows: set CAPMONSTER_API_KEY=your_key
@@ -50,6 +53,10 @@ pytest -q
 | `SessionNotCreatedException` | Chrome and chromedriver versions differ. Remove old drivers from `PATH` and update Selenium. |
 | `[ERROR_ZERO_BALANCE]` / `[ERROR_KEY_DOES_NOT_EXIST]` | Top up the balance or check the API key. |
 
+## Get an API key
+
+This example needs a CapMonster Cloud account and API key. Register and get the key on the [image captcha recognition page](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-selenium-amazon-captcha&utm_content=cta). There you will also find pricing and the API description.
+
 ## Responsible use
 
 Automated access to Amazon is subject to Amazon's Conditions of Use. Run this example only where you are permitted, for example QA of your own seller workflows, and respect applicable laws. Keep your API key private.
@@ -57,4 +64,4 @@ Automated access to Amazon is subject to Amazon's Conditions of Use. Run this ex
 ## Links
 
 - Python SDK: [CapMonster Cloud Python SDK](https://github.com/CapMonsterCloud/capmonster-python-captcha-solver)
-- Image captcha recognition with CapMonster Cloud: [capmonster.cloud/en/image-to-text](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-selenium-amazon-captcha)
+- Image captcha recognition with CapMonster Cloud: [capmonster.cloud/en/image-to-text](https://capmonster.cloud/en/image-to-text/?utm_source=github&utm_medium=repo-example&utm_campaign=python-selenium-amazon-captcha&utm_content=links)
