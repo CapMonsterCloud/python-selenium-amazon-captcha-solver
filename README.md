@@ -45,6 +45,12 @@ pytest -q
 - **Real typing.** The answer is entered with `send_keys`, which fires the same keyboard events a person would, and the form is submitted with its own button (or Enter if the button is missing).
 - **Answer cleanup and retries.** `clean_answer()` keeps uppercase Latin letters only, and the loop re-checks the page because Amazon may ask again.
 
+## ImageToText basics
+
+- The task takes a picture of the captcha and returns the recognized characters as text.
+- Send only the captcha image itself. The SDK takes the raw image bytes and encodes them for you.
+- Each captcha is solved separately: when Amazon shows a new image, take a new screenshot and send a new request.
+
 ## Common errors
 
 | Symptom | Cause and fix |
